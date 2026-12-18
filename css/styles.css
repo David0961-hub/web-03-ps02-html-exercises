@@ -1,0 +1,148 @@
+:root {
+  --bg: #14161a;
+  --card: #1d2026;
+  --tile: #262a32;
+  --tile-hover: #313743;
+  --border: #333842;
+  --text: #e6e8eb;
+  --muted: #9aa1ab;
+  --accent: #7fb3ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px 48px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.page-header,
+main,
+.page-footer {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin: 0 0 6px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 0 0 28px;
+  font-size: 0.95rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  margin: 0 0 4px;
+}
+
+.section-note {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0 0 16px;
+}
+
+.tiles {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.tiles li {
+  margin: 0;
+}
+
+.tiles a {
+  display: block;
+  padding: 14px 12px;
+  background: var(--tile);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  text-decoration: none;
+  text-align: center;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.tiles a:hover,
+.tiles a:focus {
+  background: var(--tile-hover);
+  border-color: var(--accent);
+}
+
+.page-footer {
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* ---------- внутренние страницы заданий ---------- */
+
+.assignment {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 16px 48px;
+}
+
+.assignment .back {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.assignment .back:hover {
+  text-decoration: underline;
+}
+
+.assignment h1 {
+  font-size: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+}
+
+.assignment h2 {
+  font-size: 1.1rem;
+  margin-top: 28px;
+}
+
+.assignment p,
+.assignment li {
+  color: var(--text);
+}
+
+.assignment .meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.assignment pre {
+  background: var(--tile);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+}
