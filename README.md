@@ -13,11 +13,20 @@ section-1/assignment-01.html ... assignment-20.html
 section-2/assignment-01.html ... assignment-05.html
 ```
 
-## Публикация на GitHub Pages
+## Репозиторий и GitHub Pages
 
-1. Создать новый репозиторий на github.com (например, `ps02-html-exercises`),
-   публичный, без README при создании — или с ним, это не мешает.
-2. Загрузить содержимое **этой папки** в корень репозитория. Быстрый способ:
+- Репозиторий: https://github.com/David0961-hub/web-03-ps02-html-exercises
+- Сайт: https://david0961-hub.github.io/web-03-ps02-html-exercises/
+
+Статус проверен 18.12.2026 через `gh api repos/David0961-hub/web-03-ps02-html-exercises/pages`:
+`status: built`, источник `main` / `/ (root)`, `html_url` совпадает с адресом выше.
+По HTTP: корень — `200`, `css/styles.css` — `200`,
+`section-1/assignment-01.html`, `section-1/assignment-20.html`,
+`section-2/assignment-01.html`, `section-2/assignment-05.html` — все `200`.
+
+## Как публиковалось (для повторения)
+
+1. Содержимое папки лежит в корне репозитория, ветка `main`.
 
    ```bash
    cd 03-ps02-html-exercises
@@ -25,15 +34,12 @@ section-2/assignment-01.html ... assignment-05.html
    git add .
    git commit -m "PS 02 HTML exercises"
    git branch -M main
-   git remote add origin https://github.com/<ваш-логин>/ps02-html-exercises.git
+   git remote add origin https://github.com/David0961-hub/web-03-ps02-html-exercises.git
    git push -u origin main
    ```
 
-3. В репозитории открыть **Settings → Pages**.
-4. В блоке **Build and deployment** выбрать Source: **Deploy from a branch**.
-5. Ветка **main**, папка **/ (root)**, нажать **Save**.
-6. Через минуту сайт будет доступен по адресу
-   `https://<ваш-логин>.github.io/ps02-html-exercises/`.
+2. В репозитории: **Settings → Pages**, Source: **Deploy from a branch**.
+3. Ветка **main**, папка **/ (root)**, нажать **Save**.
 
 Важно: ветка именно `main` и папка именно `(root)` — иначе ссылки на
 `section-1/...` не сработают.
